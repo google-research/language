@@ -103,7 +103,7 @@ python training/train_supervised.py \
     --model_dir=${MODEL_DIR}/COCO
 ```
 
-*Important: In order to validate checkpoints with the `CIDEr` metric (when running with `--mode=evaluate`), you need to download the [COCO caption tools](https://github.com/tylin/coco-caption) and interface with them in [metric_utils.py](utils/metrics.py) (see the reference metrics section).*
+*Important: In order to validate checkpoints with the `CIDEr` metric (when running with `--mode=evaluate`), you need to download the [COCO caption tools](https://github.com/tylin/coco-caption) and interface with them in [metric_utils.py](utils/metric_utils.py) (see the reference metrics section).*
 
 ### Weakly-Supervised Pre-Training
 
